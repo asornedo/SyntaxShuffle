@@ -1,0 +1,4 @@
+Wade, 10
+Hint, 19
+Frost, 15
+Test, 6
